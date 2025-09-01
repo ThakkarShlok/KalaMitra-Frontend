@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KalaMitra - Digital Empowerment for Artisans</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F1EE;
+            color: #4B3C31;
+        }
+        .container {
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-[#F5F1EE] text-[#4B3C31] font-inter">
+
+    <header class="fixed w-full z-50 bg-[#F5F1EE] shadow-md p-4">
+        <div class="container flex items-center justify-between">
+            <div class="text-2xl font-bold flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-[#A06C46]">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <path d="M3 6h18"></path>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                KalaMitra
+            </div>
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="#home" class="hover:text-[#A06C46] transition-colors cursor-pointer">Home</a>
+                <a href="#dashboard" class="hover:text-[#A06C46] transition-colors cursor-pointer">Dashboard</a>
+                <a href="#profile" class="hover:text-[#A06C46] transition-colors cursor-pointer">Artisan Profile</a>
+                <button class="bg-[#A06C46] text-white px-6 py-2 rounded-full font-semibold hover:bg-[#8D5A3C] transition-colors">
+                    Start My Journey
+                </button>
+            </nav>
+            <div class="md:hidden">
+                <button id="menu-toggle">
+                    <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x hidden"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden mt-4 space-y-2 hidden">
+            <a href="#home" class="block py-2 px-4 hover:bg-gray-100 rounded-lg">Home</a>
+            <a href="#dashboard" class="block py-2 px-4 hover:bg-gray-100 rounded-lg">Dashboard</a>
+            <a href="#profile" class="block py-2 px-4 hover:bg-gray-100 rounded-lg">Artisan Profile</a>
+            <button class="w-full mt-2 bg-[#A06C46] text-white px-6 py-2 rounded-full font-semibold hover:bg-[#8D5A3C] transition-colors">
+                Start My Journey
+            </button>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- Home Section -->
+        <section id="home" class="bg-gradient-to-br from-[#F5F1EE] to-[#E3D9D1] text-center py-20 md:py-32">
+            <div class="container px-4">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                    Digital Empowerment for Every Artisan
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8">
+                    KalaMitra is not an e-commerce app. It's a complete AI-powered ecosystem — a digital marketing team, brand strategist, and marketplace consultant — all in one.
+                </p>
+                <button class="bg-[#A06C46] text-white px-8 py-3 rounded-full font-semibold text-lg hover:bg-[#8D5A3C] transition-colors shadow-lg">
+                    Explore Features
+                </button>
+            </div>
+        </section>
+
+        <!-- Problem Landscape Section -->
+        <section class="py-16 bg-[#FDFBF9]">
+            <div class="container px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-8">The Problem Landscape</h2>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+                    <div class="text-left">
+                        <ul class="list-disc list-inside space-y-4 text-lg">
+                            <li>Lack of digital marketing & branding skills.</li>
+                            <li>Struggle in telling craft stories online.</li>
+                            <li>Disconnection between traditional art & modern consumers.</li>
+                            <li>Limited access to national/global marketplaces.</li>
+                        </ul>
+                        <p class="mt-6 text-xl italic font-semibold text-[#8D5A3C]">
+                            “Their art is timeless. Their reach is invisible.”
+                        </p>
+                    </div>
+                    <div class="rounded-lg shadow-xl overflow-hidden">
+                        <img src="https://placehold.co/600x400/DCC9B5/4B3C31?text=Artisan+at+Work" alt="Artisan working on their craft" class="w-full h-auto object-cover" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Features Section -->
+        <section class="py-16 bg-[#EBE4DF]">
+            <div class="container px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">Key Features (Overview)</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <div class="mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46]"><path d="M2.1 2.1a6 6 0 0 1 8.8.2L12 5l-2.1-2.1a6 6 0 0 0-8.8.2L2.1 2.1zM14.9 8.9L12 5l2.1 2.1a6 6 0 0 1 8.8-.2l-2.1-2.1a6 6 0 0 0-8.8.2zM21 12l-2.1-2.1a6 6 0 0 0-8.8.2L12 5l-2.1-2.1a6 6 0 0 1 8.8.2l2.1 2.1zM2.1 21.9a6 6 0 0 0 8.8-.2L12 19l-2.1 2.1a6 6 0 0 1-8.8-.2l-2.1-2.1zM12 19l-2.1 2.1a6 6 0 0 0 8.8-.2L12 19zM21.9 21.9a6 6 0 0 1-8.8-.2L12 19l2.1 2.1a6 6 0 0 0 8.8-.2l-2.1-2.1z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">AI Storytelling Studio</h3>
+                        <p class="text-gray-600">Generates SEO descriptions, social media reels/posts, and multilingual translations.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <div class="mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46]"><path d="M11 21H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"></path><path d="M12 11h9.5M16 15l-4-4 4-4"></path><path d="M19 14h-3M19 18h-3"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">AI Market Matchmaker</h3>
+                        <p class="text-gray-600">Provides trend analysis, pricing guidance, and audience targeting.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <div class="mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46]"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V5H6.5A2.5 2.5 0 0 0 4 7.5v12z"></path><path d="M12 2v20"></path><path d="M12 5h8"></path><path d="M12 19h8"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Smart Catalog & Branding</h3>
+                        <p class="text-gray-600">Automatically generates logos, taglines, and professional catalogs.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md transform hover:scale-105 transition-transform duration-300">
+                        <div class="mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46]"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Business Insights Dashboard</h3>
+                        <p class="text-gray-600">Tracks sales patterns, predicts seasonal demand, and offers recommendations.</p>
+                    </div>
+                </div>
+                <p class="mt-12 text-xl font-semibold italic text-[#8D5A3C]">
+                    “From creation to commerce — AI does the heavy lifting.”
+                </p>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="py-16 bg-[#FDFBF9]">
+            <div class="container px-4">
+                <div class="flex flex-col md:flex-row items-center justify-between mb-8">
+                    <h2 class="text-4xl font-extrabold mb-4 md:mb-0">Artisan Dashboard</h2>
+                    <p class="text-lg">Welcome back, Ramesh!</p>
+                </div>
+
+                <!-- Quick Insights -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-md flex flex-col items-center text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46] mb-2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                        <p class="text-sm text-gray-500 font-medium">Total Sales</p>
+                        <p class="text-2xl font-bold mt-1">₹ 2,755</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md flex flex-col items-center text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46] mb-2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <p class="text-sm text-gray-500 font-medium">Items Sold</p>
+                        <p class="text-2xl font-bold mt-1">2,145</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md flex flex-col items-center text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46] mb-2"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline><polyline points="16 17 22 17 22 11"></polyline></svg>
+                        <p class="text-sm text-gray-500 font-medium">Conversion Rate</p>
+                        <p class="text-2xl font-bold mt-1">60%</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-md flex flex-col items-center text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46] mb-2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M16 8v6"></path><path d="M8 8v8"></path></svg>
+                        <p class="text-sm text-gray-500 font-medium">Active Orders</p>
+                        <p class="text-2xl font-bold mt-1">12</p>
+                    </div>
+                </div>
+
+                <!-- Sales Charts -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold mb-4">Monthly Sales</h3>
+                    <div class="h-96 w-full">
+                        <canvas id="salesChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Top Products and Recommendations -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-xl font-bold mb-4">Top Products</h3>
+                        <div class="h-72 w-full">
+                            <canvas id="productsChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-xl font-bold mb-4">Easy Recommendations</h3>
+                        <div class="space-y-4">
+                            <div class="bg-[#EBE4DF] p-4 rounded-lg flex items-start space-x-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46] flex-shrink-0 mt-1"><path d="M2.1 2.1a6 6 0 0 1 8.8.2L12 5l-2.1-2.1a6 6 0 0 0-8.8.2L2.1 2.1zM14.9 8.9L12 5l2.1 2.1a6 6 0 0 1 8.8-.2l-2.1-2.1a6 6 0 0 0-8.8.2zM21 12l-2.1-2.1a6 6 0 0 0-8.8.2L12 5l-2.1-2.1a6 6 0 0 1 8.8.2l2.1 2.1zM2.1 21.9a6 6 0 0 0 8.8-.2L12 19l-2.1 2.1a6 6 0 0 1-8.8-.2l-2.1-2.1zM12 19l-2.1 2.1a6 6 0 0 0 8.8-.2L12 19zM21.9 21.9a6 6 0 0 1-8.8-.2L12 19l2.1 2.1a6 6 0 0 0 8.8-.2l-2.1-2.1z"></svg>
+                                <div>
+                                    <h4 class="font-semibold">Seasonal Demand</h4>
+                                    <p>Stock up on Terracotta lamps for the upcoming Diwali season.</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#EBE4DF] p-4 rounded-lg flex items-start space-x-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-[#A06C46] flex-shrink-0 mt-1"><path d="M11 21H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"></path><path d="M12 11h9.5M16 15l-4-4 4-4"></path><path d="M19 14h-3M19 18h-3"></path></svg>
+                                <div>
+                                    <h4 class="font-semibold">Trending Crafts</h4>
+                                    <p>Consider creating more Madhubani art on tote bags as it's a growing trend.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button id="insights-btn" class="mt-6 w-full bg-[#A06C46] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#8D5A3C] transition-colors">
+                            Dive Deeper
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artisan Profile Section -->
+        <section id="profile" class="py-16 bg-[#FDFBF9]">
+            <div class="container px-4">
+                <div class="text-center mb-8">
+                    <h2 class="text-4xl font-extrabold mb-2">Artisan Profile</h2>
+                    <p class="text-xl text-[#8D5A3C]">Sharing the story behind the art.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+                    <div class="flex flex-col md:flex-row items-center md:items-start space-y-6 md:space-y-0 md:space-x-8">
+                        <div class="w-32 h-32 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#A06C46] shadow-md">
+                            <img src="https://placehold.co/192x192/DCC9B5/4B3C31?text=Artisan" alt="Ramesh, the Artisan" class="w-full h-full object-cover" />
+                        </div>
+                        <div class="text-center md:text-left flex-1">
+                            <h3 class="text-3xl font-bold text-[#4B3C31]">Ramesh, The Potter</h3>
+                            <p class="text-gray-500 flex items-center justify-center md:justify-start mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-1 text-[#A06C46]"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                From Kutch, Gujarat
+                            </p>
+                            <p class="mt-4 text-lg leading-relaxed text-gray-700">
+                                Meet Ramesh, a third-generation potter from the vibrant region of Kutch. He preserves the ancient art of terracotta pottery, blending traditional techniques with contemporary designs. Each piece tells a story of his heritage, the desert soil, and the timeless artistry passed down through his family.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h4 class="text-2xl font-bold mb-4">Gallery of Crafts</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                            <div class="rounded-lg overflow-hidden shadow-md group">
+                                <img src="https://placehold.co/300x300/DCC9B5/4B3C31?text=Terracotta+Diva" alt="Terracotta Diva" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform" />
+                            </div>
+                            <div class="rounded-lg overflow-hidden shadow-md group">
+                                <img src="https://placehold.co/300x300/C4B3A8/4B3C31?text=Ceramic+Pot" alt="Ceramic Pot" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform" />
+                            </div>
+                            <div class="rounded-lg overflow-hidden shadow-md group">
+                                <img src="https://placehold.co/300x300/C4A089/4B3C31?text=Handmade+Vase" alt="Handmade Vase" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform" />
+                            </div>
+                            <div class="rounded-lg overflow-hidden shadow-md group">
+                                <img src="https://placehold.co/300x300/DCC9B5/4B3C31?text=Painted+Plate" alt="Painted Plate" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform" />
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10 text-center">
+                        <h4 class="text-2xl font-bold mb-4">Find Ramesh's Art</h4>
+                        <div class="flex justify-center space-x-4">
+                            <a href="#" class="bg-[#A06C46] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#8D5A3C] transition-colors shadow-lg">
+                                Visit Etsy Shop
+                            </a>
+                            <a href="#" class="bg-[#EBE4DF] text-[#4B3C31] px-6 py-3 rounded-full font-semibold hover:bg-[#DCC9B5] transition-colors shadow-lg">
+                                Contact Directly
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#4B3C31] text-white py-8 mt-12">
+        <div class="container text-center">
+            <p>© 2024 KalaMitra. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-[#A06C46]">Twitter</a>
+                <a href="#" class="hover:text-[#A06C46]">Instagram</a>
+                <a href="#" class="hover:text-[#A06C46]">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Modal for Alerts -->
+    <div id="custom-modal" class="fixed inset-0 bg-gray-600 bg-opacity-50 flex justify-center items-center z-50 hidden">
+        <div class="bg-white p-8 rounded-lg shadow-xl max-w-sm w-full mx-4">
+            <h3 id="modal-title" class="text-2xl font-bold mb-4"></h3>
+            <p id="modal-message" class="mb-6"></p>
+            <button id="modal-close-btn" class="w-full bg-[#A06C46] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#8D5A3C] transition-colors">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Data for charts
+        const mockSalesData = {
+            labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+            datasets: [
+                {
+                    label: 'Monthly Sales',
+                    data: [150, 200, 350, 420, 380, 550],
+                    borderColor: 'rgb(120, 80, 50)',
+                    backgroundColor: 'rgba(120, 80, 50, 0.5)',
+                    tension: 0.4,
+                    pointRadius: 5,
+                    pointHoverRadius: 8,
+                },
+            ],
+        };
+
+        const mockTopProductsData = {
+            labels: ['Terracotta Divas', 'Jute Baskets', 'Ceramic Pots', 'Handwoven Scarves', 'Block Print Sarees'],
+            datasets: [
+                {
+                    label: 'Units Sold',
+                    data: [35, 28, 45, 20, 15],
+                    backgroundColor: [
+                        'rgba(120, 80, 50, 0.7)',
+                        'rgba(150, 110, 80, 0.7)',
+                        'rgba(180, 140, 110, 0.7)',
+                        'rgba(200, 160, 130, 0.7)',
+                        'rgba(220, 180, 150, 0.7)',
+                    ],
+                    borderColor: [
+                        'rgba(120, 80, 50, 1)',
+                        'rgba(150, 110, 80, 1)',
+                        'rgba(180, 140, 110, 1)',
+                        'rgba(200, 160, 130, 1)',
+                        'rgba(220, 180, 150, 1)',
+                    ],
+                    borderWidth: 1,
+                },
+            ],
+        };
+
+        const chartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { position: 'top' },
+                title: { display: true, text: 'Artisan Dashboard', font: { size: 24 } },
+            },
+            scales: { y: { beginAtZero: true } },
+        };
+
+        // Initialize charts on window load
+        window.onload = function() {
+            // Line Chart
+            const salesCtx = document.getElementById('salesChart').getContext('2d');
+            new Chart(salesCtx, {
+                type: 'line',
+                data: mockSalesData,
+                options: {
+                    ...chartOptions,
+                    plugins: {
+                        legend: { position: 'top' },
+                        title: { display: true, text: 'Monthly Sales' }
+                    }
+                }
+            });
+
+            // Bar Chart
+            const productsCtx = document.getElementById('productsChart').getContext('2d');
+            new Chart(productsCtx, {
+                type: 'bar',
+                data: mockTopProductsData,
+                options: {
+                    ...chartOptions,
+                    plugins: {
+                        legend: { position: 'top' },
+                        title: { display: true, text: 'Top Products' }
+                    }
+                }
+            });
+
+            // Handle mobile menu toggle
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            menuToggle.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                menuIcon.classList.toggle('hidden');
+                closeIcon.classList.toggle('hidden');
+            });
+            
+            // Handle custom modal
+            const customModal = document.getElementById('custom-modal');
+            const modalCloseBtn = document.getElementById('modal-close-btn');
+            const insightsBtn = document.getElementById('insights-btn');
+
+            insightsBtn.addEventListener('click', () => {
+                document.getElementById('modal-title').innerText = 'Insights';
+                document.getElementById('modal-message').innerText = 'This feature would provide deep insights from market trends and data analysis.';
+                customModal.classList.remove('hidden');
+            });
+
+            modalCloseBtn.addEventListener('click', () => {
+                customModal.classList.add('hidden');
+            });
+
+        };
+    </script>
+</body>
+</html>
